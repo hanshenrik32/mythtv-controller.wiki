@@ -4,10 +4,10 @@ To install the project do.
 
 $tar -zxvf mythtv-controller-0.36.0.tgz
 
-cd mythtv-controller-0.36
-sudo make installsound
-make compile
-sudo make install
+* cd mythtv-controller-0.36
+* sudo make installsound
+* make compile
+* sudo make install
 
 Install dir is /usr/share/mythtv-controller/
 config file is /etc/mythtv-controller.conf
