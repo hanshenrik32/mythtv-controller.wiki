@@ -5,7 +5,7 @@ To install the project do.
 $tar -zxvf mythtv-controller-0.36.0.tgz
 
 *  cd mythtv-controller-0.36
-*  sudo sh ./apt-get apt-get.sh 
+*  sudo sh ./apt-get.sh 
 *  sudo make installsound
 *  make compile
 *  sudo make install
