@@ -2,7 +2,7 @@ Welcome to the mythtv-controller wiki!
 
 To install the project do.
 
-$tar -zxvf mythtv-controller-0.36.0.tgz
+$tar -zxvf mythtv-controller-0.36.1.tgz
 
 *  cd mythtv-controller-0.36
 *  sudo sh ./apt-get.sh 
