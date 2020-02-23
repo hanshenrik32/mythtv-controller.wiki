@@ -2,9 +2,13 @@ Welcome to the mythtv-controller wiki!
 
 To install the project do.
 
-$tar -zxvf mythtv-controller-0.38.1.tgz
+Download the tgz file.
 
-*  cd mythtv-controller-0.38.1
+Alway download the newest version.
+
+$tar -zxvf mythtv-controller-0.38.2.tgz
+
+*  cd mythtv-controller-0.38.2
 *  sudo sh ./apt-get.sh 
 *  sudo make installsound
 *  make compile
