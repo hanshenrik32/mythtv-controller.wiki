@@ -14,7 +14,7 @@ $tar -zxvf mythtv-controller-0.38.2.tgz
 *  make compile
 *  sudo make install
 
-Install dir is /usr/share/mythtv-controller/
+Install dir is /opt/mythtv-controller/
 config file is /etc/mythtv-controller.conf
 
 Use F1 after start to the setup menu.
