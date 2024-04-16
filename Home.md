@@ -8,7 +8,7 @@ Alway download the newest version.
 
 $tar -zxvf mythtv-controller-0.38.2.tgz
 
-*  cd mythtv-controller-0.38.2
+*  cd mythtv-controller
 *  sudo sh ./apt-get.sh 
 *  sudo make installsound
 *  make compile
