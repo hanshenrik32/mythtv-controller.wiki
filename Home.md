@@ -6,7 +6,7 @@ Download the tgz file.
 
 Alway download the newest version.
 
-$tar -zxvf mythtv-controller-0.38.2.tgz
+$ tar -zxvf mythtv-controller-0.41.0.tgz
 
 *  cd mythtv-controller
 *  sudo sh ./apt-get.sh 
