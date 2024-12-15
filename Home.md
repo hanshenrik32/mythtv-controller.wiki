@@ -4,7 +4,7 @@ To install the project do.
 
 Download the tgz file.
 
-Alway download the newest version.
+Always download the newest version.
 
 $ tar -zxvf mythtv-controller-0.41.0.tgz
 
